@@ -944,6 +944,7 @@ namespace GerberLibrary
                     foreach (var a in Combined)
                     {
                         PolyLine PP = new PolyLine(ShapeID);
+                        PP.ClearanceMode = ClearanceMode;
                         PP.fromPolygon(a);
                         PP.Close();
                         NewShapes.Add(PP);
@@ -1020,6 +1021,7 @@ namespace GerberLibrary
                 case "G37":
                     {
                         PolyLine PL = new PolyLine(State.LastShapeID++);
+                        PL.ClearanceMode = State.ClearanceMode;
                         foreach (var a in State.PolygonPoints)
                         {
                             PL.Add(a.X, a.Y);
