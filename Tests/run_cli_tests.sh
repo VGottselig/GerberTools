@@ -4,10 +4,10 @@ set -e
 # Setup Test Environment
 TEST_DIR="Tests/GerberTools.TestGenerator/TestFiles"
 GENERATOR_PROJ="Tests/GerberTools.TestGenerator/GerberTools.TestGenerator.csproj"
-GERBER_TO_IMAGE_DLL="GerberToImage/bin/Debug/net9.0/GerberToImage.dll"
-GERBER_TO_DXF_DLL="GerberToDxf/GerberToDxf/bin/Debug/net9.0/GerberToDxf.dll"
-GERBER_SPLITTER_DLL="GerberSplitter/bin/Debug/net9.0/GerberSplitter.dll"
-GERBER_TO_OUTLINE_DLL="GerberToOutline/bin/Debug/net9.0/GerberToOutline.dll"
+GERBER_TO_IMAGE_DLL="GerberToImage/bin/Debug/net10.0/GerberToImage.dll"
+GERBER_TO_DXF_DLL="GerberToDxf/GerberToDxf/bin/Debug/net10.0/GerberToDxf.dll"
+GERBER_SPLITTER_DLL="GerberSplitter/bin/Debug/net10.0/GerberSplitter.dll"
+GERBER_TO_OUTLINE_DLL="GerberToOutline/bin/Debug/net10.0/GerberToOutline.dll"
 
 echo "=== 1. Generating Test Data ==="
 dotnet run --project "$GENERATOR_PROJ" -- "$TEST_DIR"
